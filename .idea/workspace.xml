@@ -4,10 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="684c8c37-4a27-4f62-9e94-e17cc2f8eb5e" name="Changes" comment="Exercice 1 done.">
+    <list default="true" id="684c8c37-4a27-4f62-9e94-e17cc2f8eb5e" name="Changes" comment="Exercise 2 done.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/io/javabrains/reactiveworkshop/Exercise2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/io/javabrains/reactiveworkshop/Exercise2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/io/javabrains/reactiveworkshop/ReactiveSources.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/io/javabrains/reactiveworkshop/ReactiveSources.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/io/javabrains/reactiveworkshop/Exercise3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/io/javabrains/reactiveworkshop/Exercise3.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/io/javabrains/reactiveworkshop/Exercise4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/io/javabrains/reactiveworkshop/Exercise4.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -40,61 +40,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="4.46772963300029E-62" />
-      <entry key="MS500" value="5.370630972794611E-13" />
-      <entry key="S2" value="9.128021166362931E-4" />
-      <entry key="S5" value="0.08515131468496369" />
-      <entry key="S10" value="0.5542305312069147" />
-      <entry key="S30" value="3.6147382909353207" />
-      <entry key="S60" value="7.251501774552426" />
-      <entry key="M2" value="11.881151233185921" />
-      <entry key="M5" value="18.695159526624234" />
-      <entry key="M10" value="24.058184392519134" />
-      <entry key="M15" value="28.194514527321452" />
-      <entry key="M30" value="43.42282982552228" />
-      <entry key="H1" value="74.57775883235416" />
-      <entry key="H2" value="111.64892622854582" />
-      <entry key="H4" value="141.40585541650378" />
-      <entry key="D1" value="175.05162488970592" />
-      <entry key="W1" value="181.83660976580407" />
+      <entry key="MS100" value="1.5223767672499011E-35" />
+      <entry key="MS500" value="1.7900227633851134E-7" />
+      <entry key="S2" value="0.034487764519797556" />
+      <entry key="S5" value="0.3956150078100618" />
+      <entry key="S10" value="0.9449823752313947" />
+      <entry key="S30" value="2.8176609874270127" />
+      <entry key="S60" value="5.4891949325842635" />
+      <entry key="M2" value="8.86031818585033" />
+      <entry key="M5" value="13.878937461169716" />
+      <entry key="M10" value="21.34413593148991" />
+      <entry key="M15" value="28.04487324943578" />
+      <entry key="M30" value="46.35416639754772" />
+      <entry key="H1" value="79.62236007398704" />
+      <entry key="H2" value="121.05770422883744" />
+      <entry key="H4" value="156.00625593812237" />
+      <entry key="D1" value="197.08062678066517" />
+      <entry key="W1" value="205.54325923188594" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000203244" />
-      <entry key="S2" value="1.002148111150764" />
-      <entry key="S5" value="1.1073407967498343" />
-      <entry key="S10" value="1.5443920831655902" />
-      <entry key="S30" value="3.190326343669198" />
-      <entry key="S60" value="4.6345266162530425" />
-      <entry key="M2" value="6.880337945499934" />
-      <entry key="M5" value="10.884203590492964" />
-      <entry key="M10" value="14.2468360423516" />
-      <entry key="M15" value="16.69940803184982" />
-      <entry key="M30" value="25.09168703283165" />
-      <entry key="H1" value="41.41698705491188" />
-      <entry key="H2" value="60.14803909333143" />
-      <entry key="H4" value="74.8377096497671" />
-      <entry key="D1" value="91.17565200350094" />
-      <entry key="W1" value="94.44100767516059" />
+      <entry key="MS100" value="1.0000000000000362" />
+      <entry key="MS500" value="1.002052367101015" />
+      <entry key="S2" value="1.2579417580918968" />
+      <entry key="S5" value="1.973648615006741" />
+      <entry key="S10" value="2.930183865503798" />
+      <entry key="S30" value="5.983631780110591" />
+      <entry key="S60" value="9.576556218250833" />
+      <entry key="M2" value="13.889349364283081" />
+      <entry key="M5" value="19.56118513738928" />
+      <entry key="M10" value="25.772378936117384" />
+      <entry key="M15" value="30.640768752843293" />
+      <entry key="M30" value="42.286283267386516" />
+      <entry key="H1" value="60.96850954213726" />
+      <entry key="H2" value="82.79173313552548" />
+      <entry key="H4" value="100.60540818663743" />
+      <entry key="D1" value="121.10465929573017" />
+      <entry key="W1" value="125.28226993011225" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0018865943924313384" />
-      <entry key="MS500" value="0.2851909289679052" />
-      <entry key="S2" value="0.7320906303958215" />
-      <entry key="S5" value="1.0178401187784374" />
-      <entry key="S10" value="1.8600106046549583" />
-      <entry key="S30" value="6.484355176426199" />
-      <entry key="S60" value="11.598876922210554" />
-      <entry key="M2" value="18.525584334918033" />
-      <entry key="M5" value="29.42915508596532" />
-      <entry key="M10" value="38.21108045187223" />
-      <entry key="M15" value="44.82306989187647" />
-      <entry key="M30" value="68.46432570356768" />
-      <entry key="H1" value="115.95484946828182" />
-      <entry key="H2" value="171.76855796494212" />
-      <entry key="H4" value="216.22606961205463" />
-      <entry key="D1" value="266.22375487566114" />
-      <entry key="W1" value="276.27709705786754" />
+      <entry key="MS100" value="9.748149425328916E-13" />
+      <entry key="MS500" value="0.00449348028704336" />
+      <entry key="S2" value="0.4655257551377113" />
+      <entry key="S5" value="1.8014521158229109" />
+      <entry key="S10" value="3.4466022623295665" />
+      <entry key="S30" value="8.442034871264351" />
+      <entry key="S60" value="14.748650303310233" />
+      <entry key="M2" value="22.50652866000867" />
+      <entry key="M5" value="33.29601905287257" />
+      <entry key="M10" value="47.01490994264385" />
+      <entry key="M15" value="58.601622408278395" />
+      <entry key="M30" value="88.57824877510154" />
+      <entry key="H1" value="140.54303397643153" />
+      <entry key="H2" value="203.81570595080052" />
+      <entry key="H4" value="256.5908099027885" />
+      <entry key="D1" value="318.1810491804654" />
+      <entry key="W1" value="330.8249017992989" />
     </decayedShown>
   </component>
   <component name="OptimizeOnSaveOptions">
@@ -113,6 +113,8 @@
   "keyToString": {
     "Application.Exercise1.executor": "Run",
     "Application.Exercise2.executor": "Run",
+    "Application.Exercise3.executor": "Run",
+    "Application.Exercise4.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -135,7 +137,7 @@
       <recent name="io.javabrains.reactiveworkshop" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Exercise2">
+  <component name="RunManager" selected="Application.Exercise4">
     <configuration name="Exercise1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="io.javabrains.reactiveworkshop.Exercise1" />
       <module name="reactive-example" />
@@ -162,6 +164,32 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Exercise3" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="io.javabrains.reactiveworkshop.Exercise3" />
+      <module name="reactive-example" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="io.javabrains.reactiveworkshop.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Exercise4" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="io.javabrains.reactiveworkshop.Exercise4" />
+      <module name="reactive-example" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="io.javabrains.reactiveworkshop.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Exercise7" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="io.javabrains.reactiveworkshop.Exercise7" />
       <module name="reactive-example" />
@@ -175,39 +203,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Exercise8" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="io.javabrains.reactiveworkshop.Exercise8" />
-      <module name="reactive-example" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="io.javabrains.reactiveworkshop.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Exercise9" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="io.javabrains.reactiveworkshop.Exercise9" />
-      <module name="reactive-example" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="io.javabrains.reactiveworkshop.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Exercise4" />
+        <item itemvalue="Application.Exercise3" />
         <item itemvalue="Application.Exercise2" />
         <item itemvalue="Application.Exercise1" />
         <item itemvalue="Application.Exercise7" />
-        <item itemvalue="Application.Exercise9" />
-        <item itemvalue="Application.Exercise8" />
       </list>
     </recent_temporary>
   </component>
@@ -245,7 +247,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Exercice 1 done." />
-    <option name="LAST_COMMIT_MESSAGE" value="Exercice 1 done." />
+    <MESSAGE value="Exercise 2 done." />
+    <option name="LAST_COMMIT_MESSAGE" value="Exercise 2 done." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
