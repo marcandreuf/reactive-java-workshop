@@ -5,14 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="684c8c37-4a27-4f62-9e94-e17cc2f8eb5e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/dictionaries/javabrains.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/io/javabrains/reactiveworkshop/Exercise1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/io/javabrains/reactiveworkshop/Exercise1.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -43,26 +39,97 @@
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000124309887002" />
+      <entry key="S5" value="1.0146434200599481" />
+      <entry key="S10" value="1.216232045929976" />
+      <entry key="S30" value="3.443745647899954" />
+      <entry key="S60" value="6.752843689990194" />
+      <entry key="M2" value="10.484614887066883" />
+      <entry key="M5" value="17.035343928678387" />
+      <entry key="M10" value="28.485641550733433" />
+      <entry key="M15" value="39.58078171696397" />
+      <entry key="M30" value="65.41833248127142" />
+      <entry key="H1" value="92.77767049636661" />
+      <entry key="H2" value="113.92201888399013" />
+      <entry key="H4" value="127.27854457932462" />
+      <entry key="D1" value="140.19605369074856" />
+      <entry key="W1" value="142.59465758179786" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.3091865535550563E-92" />
+      <entry key="MS500" value="4.706527906175606E-19" />
+      <entry key="S2" value="2.824768243955973E-5" />
+      <entry key="S5" value="0.023349270748179208" />
+      <entry key="S10" value="0.3029732375892398" />
+      <entry key="S30" value="2.3660839262730042" />
+      <entry key="S60" value="4.416757031368733" />
+      <entry key="M2" value="6.319151595552209" />
+      <entry key="M5" value="10.060405412790706" />
+      <entry key="M10" value="16.80711513695447" />
+      <entry key="M15" value="23.099713142540423" />
+      <entry key="M30" value="36.81541408042016" />
+      <entry key="H1" value="50.23159696510162" />
+      <entry key="H2" value="60.05460509263886" />
+      <entry key="H4" value="66.07191032944836" />
+      <entry key="D1" value="71.77556356982646" />
+      <entry key="W1" value="72.82327978213718" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.64953429842514E-4" />
+      <entry key="MS500" value="0.20532767518801648" />
+      <entry key="S2" value="0.673172663373965" />
+      <entry key="S5" value="0.8831844709632894" />
+      <entry key="S10" value="1.3836008807676496" />
+      <entry key="S30" value="5.618342956120602" />
+      <entry key="S60" value="10.995505083858115" />
+      <entry key="M2" value="16.678273713656584" />
+      <entry key="M5" value="27.009021884563552" />
+      <entry key="M10" value="45.208152632731114" />
+      <entry key="M15" value="62.59787955181166" />
+      <entry key="M30" value="102.16530636205171" />
+      <entry key="H1" value="142.9626125581966" />
+      <entry key="H2" value="173.94893060091394" />
+      <entry key="H4" value="193.3353011199228" />
+      <entry key="D1" value="211.9688881136165" />
+      <entry key="W1" value="215.41754218626872" />
+    </decayedShown>
+  </component>
   <component name="OptimizeOnSaveOptions">
     <option name="myRunOnSave" value="true" />
   </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="27vuubJ8YjgMH3yN1OLMmwH5r2f" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">
-    <property name="ASKED_SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
-    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
-    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
-    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
-    <property name="code.cleanup.on.save" value="true" />
-    <property name="full.screen.before.presentation.mode" value="true" />
-    <property name="last_directory_selection" value="$PROJECT_DIR$/src/main/java" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
-    <property name="settings.editor.selected.configurable" value="preferences.general" />
-  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Exercise1.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/madpad/projects/reactive-java-workshop&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  }
+}</component>
   <component name="RecentsManager">
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="io.javabrains.reactiveworkshop" />
@@ -144,6 +211,13 @@
       </list>
     </recent_temporary>
   </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -154,6 +228,9 @@
       <updated>1650213103534</updated>
     </task>
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
