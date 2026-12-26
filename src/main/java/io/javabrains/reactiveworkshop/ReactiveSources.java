@@ -4,6 +4,7 @@ import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 
 import java.time.Duration;
+import java.util.concurrent.ThreadLocalRandom;
 
 /**
  * This class is a source of reactive streams used in the exercises.
@@ -21,7 +22,11 @@ public class ReactiveSources {
     public static Flux<Integer> intNumbersFlux() {
         return Flux
                 .range(1, 10)
-                .delayElements(Duration.ofSeconds(1));
+                .delayElements(randomDelay());
+    }
+
+    private static Duration randomDelay() {
+        return Duration.ofMillis(ThreadLocalRandom.current().nextInt(100, 301));
     }
 
     public static Flux<Integer> intNumbersFluxWithException() {
