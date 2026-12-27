@@ -5,6 +5,7 @@ import org.reactivestreams.Subscription;
 import reactor.core.publisher.BaseSubscriber;
 
 import java.io.IOException;
+import java.time.Duration;
 
 public class Exercise5 {
 
@@ -42,6 +43,11 @@ class CustomSubscriber<T> extends BaseSubscriber<T> {
 
     public void hookOnNext(@NonNull T event) {
         System.out.println("Processing event " + event.toString());
-        request(5);
+        try {
+            Thread.sleep(Duration.ofSeconds(2));
+        } catch (InterruptedException e) {
+            throw new RuntimeException(e);
+        }
+        request(3);
     }
 }
