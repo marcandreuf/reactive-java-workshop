@@ -1,10 +1,14 @@
 package io.javabrains.reactiveworkshop;
 
+import org.jspecify.annotations.NonNull;
+import org.reactivestreams.Subscription;
+import reactor.core.publisher.BaseSubscriber;
+
 import java.io.IOException;
 
 public class Exercise5 {
 
-    public static void main(String[] args) throws IOException {
+    static void main() throws IOException {
 
         // Use ReactiveSources.intNumberFlux() and ReactiveSources.userMono()
 
@@ -14,15 +18,30 @@ public class Exercise5 {
                 err -> System.out.println("Error: " + err.getMessage()),
                 () -> System.out.println("IntNumber subscribe is complete."));
 
-        // Subscribe to a flux using an implementation of BaseSubscriber
         ReactiveSources.userMono().subscribe(
                 e -> System.out.println(e),
                 err -> System.out.println(err.getMessage()),
                 () -> System.out.println("User Mono is complete"));
+
+        // Subscribe to a flux using an implementation of BaseSubscriber
+        ReactiveSources.intNumbersFlux().subscribe(new CustomSubscriber<>());
+
 
         System.out.println("Press a key to end");
         System.in.read();
 
     }
 
+}
+
+class CustomSubscriber<T> extends BaseSubscriber<T> {
+    public void hookOnSubscribe(@NonNull Subscription subscription) {
+        System.out.println("Custom subscriber subscribed.");
+        request(1);
+    }
+
+    public void hookOnNext(@NonNull T event) {
+        System.out.println("Processing event " + event.toString());
+        request(5);
+    }
 }
